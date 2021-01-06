@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="vast.xsd" version="3.0">
+ <Ad id="710743816">
+  <Wrapper>
+   <AdSystem>GDFP</AdSystem>
+   <VASTAdTagURI><![CDATA[https://ad.doubleclick.net/ddm/pfadx/N84602.2425704JOOX/B25063857.288963766;sz=0x0;ord=%%TTD_CACHEBUSTER%%;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;dcmt=text/xml;dc_vast=3;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755}]]></VASTAdTagURI>
+  </Wrapper>
+ </Ad>
+</VAST>
