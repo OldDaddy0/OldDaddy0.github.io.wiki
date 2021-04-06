@@ -11,6 +11,6 @@ git add .
 git commit -m "【Update】$1"
 git push origin
 
-echo "访问文件：https://raw.githubusercontent.com/wiki/OldDaddy0/OldDaddy0.github.io/path/filename"
+echo "访问文件：https://raw.githubusercontent.com/wiki/OldDaddy0/OldDaddy0.github.io/tencent/x"
 
 exit 0
