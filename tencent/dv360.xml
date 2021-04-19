@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="vast.xsd" version="2.0">
+   <Ad id="494137668">
+      <InLine>
+         <AdSystem>DBM</AdSystem>
+         <AdTitle>In-Stream Audio</AdTitle>
+         <Error><![CDATA[https://pagead2.googlesyndication.com/pagead/gen_204?id=notify&exchange=rubicon&creative_id=344640335&creative_type=96&usl_id=159086675113&errorcode=[ERRORCODE]&asseturi=[ASSETURI]&ord=[CACHEBUSTING]&offset=[CONTENTPLAYHEAD]&d=APEucNXsVRbGNKoNcRlWsGS6s9TgdRLMu2SyMnqrTPm-beBwm2s2wrc3N5avA-tEmZZj2qo2IsTzu_LbOVf9gxQ2SG9o_4VQrQ]]></Error>
+         <Impression><![CDATA[https://googleads4.g.doubleclick.net/pcs/view?xai=AKAOjstvUHPJWooyHtSwpLXqRtPj7nGBVVhUgj_CcBNZRb_Pc0kSPme_-73WRrtlndear8SLu4ZE9D3Vpxwy3F1s4MC72ZlDSDha7QC_UHWEm2i5TokXifc1q7i2BY1PY8yz-t_4IzSMj-EDwIoBhfhlUgpRorBymbI-pdrDL-vSr-Q6ZcjfyyxEnP8DEcJofdRRXBDmSFyiDgRb6cR0B3PMS43ghnSayj03_LVzq_kVfYaE2jwHjIIocAoQwv2RTemXVrQ7ATwch5l1gEcviV6h0b98fXPd0cr_F3UYcaLDDdIiMfQc86Qlx3vNOYuxNolvebBpoyfx5TGF9Q7aTM_kNdqPEQbjbly7A5rbITxnTvlwhwYQe5j40ARKERpR7K6xjS5cw0dAFRMQca9iyxpTs4WzMwv4uJQsgcemjilYza314kNAaqq8fLDTwqylQMgSEHzefsntd6KGdv9WVuS3xmQa9SUg8qjnpUg59Eg7uhY2qIvbsoLK5f27Y2XB6xcR_4MMmugHWPZVKYWgfvImF212OkWvfwXeckjOMETRTZrBGOsKV0yA7JCxoMq-5IhwPHtCG5Pfa8Bd-XC3YZ70Bu-1uggV5sMLhC43lNrHqotAuW234yhtgje1LdhP_2BhzJCOCB3NGqQhe3ULP7wjTS4YKmRDs4JBsw3k8VkeFfxGWJc_KscHMjcBXxqQqLUGMxWOSomWtH0AiZuA5lcfUnz18fkQmZ3cJU25zSNYHi6uCP91N5Z2fpv_zlnqjdhT9fNfgulHaY4NiVmn9W6v1PNHX0oaXObhZsWVAXdL8LQJvKcp7ubzO2sUqwV_28iugyDyXQfd3HlCOlcp5N8je4W1vXKNT4hUWHwIA0vmUx-aUYLYVnDRTivBDudjFe2pkU1-_cpj0lpI_vUQW8X-6layEt_iqZ1omD7VKGR44gi3dG7diLf50KT7aHjGv66kjCQD631jTMQT6yd7kcDPodGRkmxrvy3N2S2mQkf1e5dNu2-I99cXjM5lLhsTGbiDasJioBuDRt5w4pywXjkOoHCdWbKx-tXOc3BbCXWhZHUDFCH4HitoNHPJIEB-5ZaXY5IX7fHMWKVwrTXzjuPD4ShMe9cRugnk3v5gPlAOLP-gKR_6iiB4dW30bDqNZvbYGiAEoAIO8tlHT7hWrZfUjIHNP536N5A_k-ItJ4T6WJxvDECJPjvdulf7ug&sai=AMfl-YTfL4ktNlIBmRi9pb1mfNFHcv-p2lyNMqdgJhXsLanHRreCQz72a-ltqxsBTNWVLq9RDa744yGI24wE9VlS1MoauS3Kx3ckpwSDSC5b_DRK_Y1AmDYBwac4Dk5tsPveubGXKuirOh999P-nY8_2U1bVMnBTUz8Ye2TM333-EjuzBENiU9d1Aj4jE9T457foR6x9cWo1OXqv03vCaBQiJ1cR_7o8w4GsgvJpIao8DhsOwVx90L0Vr02YpIqdf5Uqd0N11zT3MdtRLx5v3DQcTfsL21RWe3tdg7E_ddG0mXe3LwzO47H8ICCrcLSCzUeVNYFC8Ce8NYSI5T2HB_61&sig=Cg0ArKJSzHQuo2tqSJh8EAE&pr=8:01356EBA9B2D6FE4&urlfix=1&adurl=]]></Impression>
+         <Impression><![CDATA[https://googleads.g.doubleclick.net/xbbe/pixel?d=CKmuShDD0aT8ARjPlqukASABMAE&v=APEucNV7u-9lqVse8AtDOevTieKmQU7WVJoWkFPME_YPAkLCyI0Xze-FktaQTmnA_MDG2XqDoJ5OtqL2zbH9gW63GQSRGfIV-Q]]></Impression>
+         <Creatives>
+            <Creative id="149272085" sequence="1">
+               <Linear>
+                  <Duration>00:00:17</Duration>
+                  <TrackingEvents>
+                     <Tracking event="start"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200017;]]></Tracking>
+                     <Tracking event="firstQuartile"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200027;]]></Tracking>
+                     <Tracking event="midpoint"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200024;]]></Tracking>
+                     <Tracking event="thirdQuartile"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200028;]]></Tracking>
+                     <Tracking event="complete"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200019;]]></Tracking>
+                     <Tracking event="mute"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200022;]]></Tracking>
+                     <Tracking event="unmute"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200031;]]></Tracking>
+                     <Tracking event="pause"><![CDATA[https://ade.googlesyndication.com/ddm/activity/dc_oe=ChMIlYT396GJ8AIVC72WCh2orQulEAAYACCV7JZHQhMIpuLn96GJ8AIVi8JMAh0Btgx0;met=1;ecn1=1;etm1=0;eid1=200021;]]></Tracking>
+                  </TrackingEvents>
+                  <VideoClicks>
+                     <ClickThrough><![CDATA[https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvQrcx94eOHl9RP-hRACKMXF-fWJHGMzPKc4wWy4jGZ5Zukt0R5qMoUSLwC0SF1ruKDBg9DBYyh2tu-6KTVCOPOELW3Sa5_Xe0F2G3v94RCfxPL6MLeR1qTEbRthCa_YZNhHiaIgY2OPtNrWvNGXboUQDWAIZRrU-zdZXXmlvTqaU1MD8p5j9xWD-EBWsGKeVExKw3ROaIECLBzYVA4vyiN9R3P9fH_0t5ltEwJqdMaTRh9HaWVrTXjN-LIsCUuqTARe47NuuUBZyQ2RCLA3ZuPSgZurWsRS7VBZP8C8xrRongF6T4Y3grL9eOXD71FJ9prtto-9tx2PQI9lkYF7QLP0kCo97KMQn2SPMFe7j9NE3Vp09MPYPImx_UdEBpIgBjZFOxc5zLpRZBmU4xbIUKIJismOkKG3ZJ53gTtKCfyAae7YYkFyDodxIqNTG60WAmrZrFX6Ocu5Jv7eOEqjHY8T5Kugg89df2vdnVxKttewmzl7m5T15dYZjAY9nbphdtg8jMo41pwYD9T5kGUPjK2K2zG9rZB0EsDSaKOtuwX5cXSR4jm_Ek9EWH4UHOslS-LGcIYNDQl1BCNG_j0OXYeHbSdi28ISExEIhJJHa92TKotPMJuG0KeHWnJZN_GKgQhJqR15FdGFlbGhNb1A1Ss7HwraQfTiso-tqHCTsx2ZuLy1xVCxkXHgaAwROia8GkgX_pCA5ZZWKFZkwdPDODdkenPbTW__4e5tz24J8gKAhJu4bCzUqEpGH9e4H5Cd-1Jd4pCKYFm6hoKDy8RRJyLuJNlUiZImHMLSA2OLUm-nDaAS1cyTuaiwkkAtA3tAfzNWei47sE-3zWt7nnufdkO_IJYmf3UqVR5sqtxKgsPnvSN_qGtetA8gYxH5743-99HtNDopi3BddP8JH5pX-ivtRUMkosD68apDngHkP9On25_WT8knGThcH_Zncj4GroUNR1kkf4NlFtrcRANrgPjoLU6AUEyax9UuYcn9dIyou_x5tbVJrMKG830em77ljmxVK6m9uhxvxiqGuzTFT3PqvZtcgslk2Ff3utaC5xn21fZq24xfnMMLO8RrHga2FgdF2jL6c5TyhtFNhSJF-SjFXm3wlntaqEZ-_Oak-EKn1-YjD2TZDhIO1rePydG03bRQ7LPBXNc8nUspBlrutbEXPAUDkujWwdrojui41oTFxMU4aBUQ2XURzY5snWdJTh-paOJZy7FfpaAzBgJexUiPXU&sai=AMfl-YS_-18p-5P8bfQWJ7tQIWaBt9VKAgLbe0uOR6iDm0BMeEfoqehspOFrMhuf-4BGyoPWhDQIygQc0DpFamoA7RpMpAzAIDTDAevXXxVYGA7KjJiCtH0os5uF8vQ1fI1baFFkwA-J0EaJe0l79pONNanm582DEBNpSIsFDyb0yMnIicPX7XToIzTmEjKwLTnHq3cryUpwsxG_nLrmWe6lxEBOXfdFu88fMWxyeIRaSOC6Ktbh6nuvi4UKRXTW-7gTrBHzUtXNnOsWxyG_K8f5bcFu2qOLG_frdDJugJ-cUBFs8CALrHmbE-u1DTmozghNCm0PBS1voG-fs4mQvTTKTaTgmAzMqaC9nQ&sig=Cg0ArKJSzNX2r4jNjCsDEAE&pr=8:01356EBA9B2D6FE4&urlfix=1&adurl=https://open.joox.com/s/rd%3Fk%3Dj9tQy]]></ClickThrough>
+                  </VideoClicks>
+                  <MediaFiles>
+                     <MediaFile delivery="progressive" width="0" height="0" type="audio/mpeg" bitrate="319" scalable="false" maintainAspectRatio="false"><![CDATA[https://gcdn.2mdn.net/videoplayback/id/b38b4f85b3e46883/itag/25/source/web_video_ads/ctier/L/ip/0.0.0.0/ipbits/0/expire/3762233206/sparams/id,itag,source,ctier,ip,ipbits,expire/signature/A8B4B5A76DA6A317E57F52333AE25CD1FE95348E.5AE25470080CD0DA56E6DA3068B54C912915FE2D/key/ck2/file/file.mp3]]></MediaFile>
+                     <MediaFile delivery="progressive" width="0" height="0" type="audio/ogg" bitrate="150" scalable="false" maintainAspectRatio="false"><![CDATA[https://gcdn.2mdn.net/videoplayback/id/b38b4f85b3e46883/itag/378/source/web_video_ads/ctier/L/ip/0.0.0.0/ipbits/0/expire/3762233206/sparams/id,itag,source,ctier,ip,ipbits,expire/signature/4BEBA0402A7E9A45B824B41F3DBFFB332D9672B2.93F804018B0354796B5480A3F50896C8C97420AE/key/ck2/file/file.ogg]]></MediaFile>
+                  </MediaFiles>
+               </Linear>
+            </Creative>
+            <Creative id="149271842" sequence="1">
+               <CompanionAds>
+                  <Companion id="149271842" width="300" height="250">
+                     <StaticResource creativeType="image/png"><![CDATA[https://s0.2mdn.net/simgad/15686104529319101572]]></StaticResource>
+                     <TrackingEvents>
+                        <Tracking event="creativeView"><![CDATA[https://googleads4.g.doubleclick.net/pcs/view?xai=AKAOjstFF65-nIA8yl7A50WJipbSEUMH9qMZPiid0S4D1-WeNd6_a_oHrtvuXG5BS_wQ2hfNwjOtwkTAg9l32ZKu-b__P0DqpLtqfwp_ZoT1BYdBY1dITQ&sai=AMfl-YSfqmsq9KipMCLTsxfZtwXD8x2BGRqQUikeglBNp7tUMz79FZeYbnelLdeOhYPgtgYqNUPeqHdkgiuSgA4KB8265d-rzf15L6O6CqrlkZhEaM9KG4cqPJA2VRw7eQoXPWr2mjUIS8bcqsj7hKS7oIHnl-1h4gEgylrgrq8A3g&sig=Cg0ArKJSzLLJ2cKp-nqUEAE&urlfix=1&adurl=]]></Tracking>
+                     </TrackingEvents>
+                     <CompanionClickThrough><![CDATA[https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstFF65-nIA8yl7A50WJipbSEUMH9qMZPiid0S4D1-WeNd6_a_oHrtvuXG5BS_wQ2hfNwjOtwkTAg9l32ZKu-b__P0DqpLtqfwp_ZoT1BYdBY1dITQ&sai=AMfl-YRnwOYiVtJmBosei_7v1Fu68aCa-ZCDiKGY8Redw74S5DWABz02cRijSk-Hy_OoEwBbAXgWYkWK6MXv5DNdXEH9dXWoFWe97IXo8A_c9-GvDlP-GPDGbVaEBAfUrRl5EKK6eK4d0dylLP_9X5-kOijhgwvdh45jJhroT8H0Ng&sig=Cg0ArKJSzKfqoc48kyZ1&urlfix=1&adurl=https://open.joox.com/s/rd%3Fk%3Dj9tQy]]></CompanionClickThrough>
+                  </Companion>
+               </CompanionAds>
+            </Creative>
+         </Creatives>
+         <Extensions>
+            <Extension type="geo">
+               <Country>HK</Country>
+               <Bandwidth>4</Bandwidth>
+               <BandwidthKbps>20000</BandwidthKbps>
+            </Extension>
+            <Extension type="dart">
+               <AdServingData>
+                  <DeliveryData>
+                     <GeoData><![CDATA[ct=HK&st=&city=0&dma=0&zp=&bw=4]]></GeoData>
+                  </DeliveryData>
+               </AdServingData>
+            </Extension>
+         </Extensions>
+      </InLine>
+   </Ad>
+</VAST>
